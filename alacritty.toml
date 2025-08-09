@@ -1,0 +1,33 @@
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[colors.primary]
+# The primary colors for the terminal window
+background = '#141b1e'
+foreground = '#dadada'
+
+[colors.cursor]
+text = 'CellBackground'
+cursor = 'CellForeground'
+
+[colors.normal]
+# Normal colors used by applications
+black = '#141b1e'
+red = '#e57474'
+green = '#8ccf7e'
+yellow = '#e5c76b'
+blue = '#67b0e8'
+magenta = '#c47fd5'
+cyan = '#6cbfbf'
+white = '#dadada'
+
+[colors.bright]
+# Bright colors used for emphasis
+black = '#232a2d'
+red = '#e57474'
+green = '#8ccf7e'
+yellow = '#e5c76b'
+blue = '#67b0e8'
+magenta = '#c47fd5'
+cyan = '#6cbfbf'
+white = '#dadada'
